@@ -1,0 +1,3 @@
+Welcome to the Selenium-Test wiki!
+
+This a project to test a test website that covers all the possible combinations of website interactions. The framework is built using Selenium, Java, Maven and TestNG. Maven is using for project management and add plugins and dependencies to the project. TestNG is used to build the framework, annotations, testsuite for parallel runs and individual runs, including reporting and data driven framework.
